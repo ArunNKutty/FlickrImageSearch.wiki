@@ -1,7 +1,5 @@
 Welcome to the FlickrImageSearch wiki!
 
-Welcome to the FlickrImageSearch wiki!
-
 This app uses Flickr's API to get images which uses "flickr.photos.search" tag from Flickr to get images based on text searched
 
 Architecture Followed :+1: 
