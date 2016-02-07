@@ -13,6 +13,5 @@ Remaining :+1:
 
 Test case is pending as I had time bound myself for 3 hrs .
 Animations (Shared element transitions)
-Colors are my own.
+Colors are default ones
 
-Thanks a
